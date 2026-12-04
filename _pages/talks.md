@@ -8,6 +8,7 @@ nav_order: 6
 ---
 **2026:**
 
+- Statistics seminar, Imperial College London (4 December)
 - Statistics seminar, University of Leeds (27 November)
 - Statistics seminar, University of Glasgow (25 November)
 - BIRS workshop [Catastrophic Events in the Complex World: Mathematics and Statistics of extremes in the Age of Machine Learning](https://www.birs.ca/events/2026/5-day-workshops/26w5651), Banff (9-14 August)
